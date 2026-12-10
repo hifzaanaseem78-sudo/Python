@@ -1,0 +1,18 @@
+#list creation
+L1 = [1,2,3,4]
+print(L1)
+
+L2 = ["Hello",4.5,6+5j,5]
+print(L2)
+
+#2D
+L3 = [1,2,3,[4,5]]
+print(L3)
+
+#3D
+L4 = [[[1,2],[3,4]],[[5,6],[7,8]]]
+print(L4)
+
+#through type conversion
+L5 = list("Hifza")
+print(L5)
