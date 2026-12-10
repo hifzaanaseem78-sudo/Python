@@ -31,3 +31,16 @@ L1[-1]=500
 print(L1)
 L1[1:4]=[200,300,400]
 print(L1)
+
+#adding new items
+#append
+L1.append(600)
+print(L1)
+
+#extend
+L1.extend([700,800,900])
+print(L1)
+
+#insert
+L1.insert(1,1300)
+print(L1)
