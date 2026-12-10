@@ -16,3 +16,10 @@ print(L4)
 #through type conversion
 L5 = list("Hifza")
 print(L5)
+
+#accesssing the list
+print(L1[0])
+print(L1[-1])
+print(L1[::-1])
+print(L3[-1][0])
+print(L4[-1][-1][0])
